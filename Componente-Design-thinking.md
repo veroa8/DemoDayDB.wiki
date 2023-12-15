@@ -7,6 +7,6 @@ Welcome to the DemoDayDB wiki!
 ***
 
 
-## [Product Market Fit]
+ ## Product Market Fit
 ### Product Market Fit se utiliza para evaluar el rendimiento de un producto. Se basa en los creadores de ganancias, necesidades, aliviadores y dolores que permite que un proyecto se desarrolle y así construir un producto adecuado a las necesidades de un usuario determinado.
 
