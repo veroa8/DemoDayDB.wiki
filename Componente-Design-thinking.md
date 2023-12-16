@@ -6,6 +6,6 @@ Los 5 Por que’s es una técnica sistemática de preguntas utilizada durante la
 
 ***
 
- [Product Market Fit](https://docs.google.com/spreadsheets/d/1COL-C088f6X56K8JlN-_XKSpQEbZZT8Z/edit?usp=sharing&ouid=110607404712437540709&rtpof=true&sd=true)
+ ## [Product Market Fit](https://docs.google.com/spreadsheets/d/1COL-C088f6X56K8JlN-_XKSpQEbZZT8Z/edit?usp=sharing&ouid=110607404712437540709&rtpof=true&sd=true)
 Product Market Fit se utiliza para evaluar el rendimiento de un producto. Se basa en los creadores de ganancias, necesidades, aliviadores y dolores que permite que un proyecto se desarrolle y así construir un producto adecuado a las necesidades de un usuario determinado.
 
